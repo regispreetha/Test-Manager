@@ -1,0 +1,27 @@
+{
+  "name": "test-manager",
+  "version": "1.0.0",
+  "description": "Comprehensive Test Management Tool",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && nodemon server.js",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test",
+    "migrate": "cd backend && node migrations/runMigrations.js",
+    "seed": "cd backend && node migrations/seedData.js"
+  },
+  "keywords": [
+    "test-management",
+    "qa",
+    "testing",
+    "test-cases"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
